@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="云南警官学院智慧课程建设项目纯前端交互原型">
+  <title>智慧课程教学平台</title>
+  <link rel="stylesheet" href="login.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="智慧课程首页">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M7 10 20 4l13 6v14c0 7-13 12-13 12S7 31 7 24Z"/><path d="m12 14 8-4 8 4-8 4Z"/><path d="M12 19v6c4 3 12 3 16 0v-6M20 18v11"/></svg></span>
+        <span><strong>智慧课程</strong><small>云南警官学院</small></span>
+      </a>
+      <div class="sidebar-label">教学工作空间</div>
+      <nav id="main-nav" aria-label="主导航"></nav>
+      <div class="sidebar-foot">
+        <div class="security"><span data-icon="shield"></span><span style="align-self:center">数据安全与隐私保护</span></div>
+        <button class="help-link" data-action="open-help"><span data-icon="book"></span>功能点与操作指南</button>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" data-action="toggle-sidebar" aria-label="展开导航"><span data-icon="menu"></span></button>
+        <div class="course-picker"><span class="course-dot"></span><label class="sr-only" for="course-select">当前课程</label><select id="course-select"></select><span class="course-tag">AI 智慧课程</span></div>
+        <div class="top-actions">
+          <button class="demo-entry" data-action="open-guide"><span class="pulse-dot"></span>导航<span class="entry-count">14</span></button>
+          <div class="role-switch" aria-label="当前登录身份"><span class="role-current" id="role-current">教师端</span></div>
+          <button class="icon-btn notification-btn" data-action="notifications" aria-label="通知"><span data-icon="bell"></span><i></i></button>
+          <button class="user-menu" data-action="user-info"><span class="avatar" id="user-avatar">林</span><span class="user-name" id="user-name">林老师</span><span data-icon="down"></span></button>
+        </div>
+      </header>
+      <div class="demo-notice"><button data-action="reset-demo">重置数据</button></div>
+      <main id="main-content" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="login-root"></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script src="app.js"></script>
+  <script src="graphs.js"></script>
+  <script src="resources.js"></script>
+  <script src="ai.js"></script>
+  <script src="learning.js"></script>
+  <script src="classroom-analytics.js"></script>
+  <script src="login.js"></script>
+  <script src="bootstrap.js"></script>
+</body>
+</html>
